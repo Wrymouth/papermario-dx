@@ -21,3 +21,14 @@ MSG_PTR dx_string_to_msg(MSG_PTR msg, const char* str) {
     *msg = MSG_CHAR_READ_END;
     return msg;
 }
+
+const char* dx_storyprogress_to_string(s32 storyProgressByte)
+{
+    switch (storyProgressByte) {
+    #define X(name, value) case STORY_##name: return #name;
+        STORY_PROGRESS_LIST
+    #undef X
+    default:
+        return "NEVER";
+    }
+}
