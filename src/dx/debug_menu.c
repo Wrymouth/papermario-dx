@@ -1315,7 +1315,7 @@ void dx_debug_update_edit_progress() {
     dx_debug_nav_editable_num(&DebugStoryProgress);
 
     // draw
-    dx_debug_draw_box(SubBoxPosX, SubBoxPosY + RowHeight, 140, 2 * RowHeight + 8, WINDOW_STYLE_20, 192);
+    dx_debug_draw_box(SubBoxPosX, SubBoxPosY + RowHeight, 150, 2 * RowHeight + 8, WINDOW_STYLE_20, 192);
     dx_debug_draw_ascii("Set Progress:", DefaultColor, SubmenuPosX, SubmenuPosY + RowHeight);
     dx_debug_draw_editable_num(&DebugStoryProgress, SubmenuPosX + 80, SubmenuPosY + RowHeight);
     // GB_StoryProgress is a signed byte, which the hex digits show unsigned.
